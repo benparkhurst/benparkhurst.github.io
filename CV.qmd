@@ -1,0 +1,6 @@
+---
+title: "CV"
+permalink: /cv
+---
+
+{{< pdf Parkhurst_Dec26_CV.pdf renderer=pdfjs >}}

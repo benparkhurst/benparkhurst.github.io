@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Ben Parkhurst"
+  navbar:
+    left:
+      - CV.qmd
+      - publications.qmd
+      - resources.qmd
+      - idiolect.qmd
+      - music.qmd
+    tools:
+      - icon: linkedin
+      - href: https://www.linkedin.com/in/bdparkhurst/
+      - icon: github
+      - href: https://github.com/benparkhurst
+
+format:
+  html:
+    theme:
+      - darkly
+      - brand
+    css: styles.css
+    toc: true
+    include-in-header:
+      text: |
+        <meta name="robots" content="nosnippet, noimageindex">
+        <meta name="robots" content="noai, noimageai">
+
+
+
