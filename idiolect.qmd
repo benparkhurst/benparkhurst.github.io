@@ -81,13 +81,13 @@ I lived in Buenos Aires for ~6 weeks during one of my summers in undergrad, but 
 - I used to have the minimal pair of _yerba_ and _hierba_
 
 ### /r/
-- A little bit fricated in some positions
+- A little bit fricated in some positions, utterance-initial perhaps
 - reduced to [ɾ] word-finally, but I think that might just be general
 
 # Misc
 
 ## Positive Anymore
-- probably as a result of midwestern/very northern southern English exposure, I judge a lot of the sentences from Murray (1993) as acceptable, but I also don't produce a lot of these naturally. I've tagged those that I judge grammatically but don't produce naturally with 'yes*'
+Probably as a result of midwestern/very northern Southern English exposure, I judge a lot of the sentences from Murray (1993) as acceptable. I don't think I produce them as much as my family members who grew up in the Midwest, but I do notice myself doing so from time to time.
 
 |  evaluation  | sentence                                                                                             |
 |:------------:|------------------------------------------------------------------------------------------------------|
@@ -98,12 +98,12 @@ I lived in Buenos Aires for ~6 weeks during one of my summers in undergrad, but 
 |      yes     | He says he doesn’t do it anymore, but I know he must be lying.                                       |   
 |      yes     | Do you fish anymore?                                                                                 |   
 |      yes     | I wonder whether you could get a part to fit that anymore?                                           |   
-|      yes*    | Do you ever wonder anymore about things like life after death?                                       |   
+|      yes     | Do you ever wonder anymore about things like life after death?                                       |   
 |      yes     | Is it the same anymore as it used to be?                                                             |   
 |      yes     | In college basketball anymore, any team seems to be ale to beat any other team on any given night.   |   
 |      yes     | The only thing anymore about politicians is they’re all crooked.                                     |   
-|      yes*    | He used to take naps on the couch, but he sprawls out in that new lounge chair anymore.              |   
-|      yes*    | Panythose are so expensive anymore that I just try to get a good suntan and forget about it.         |   
+|      yes     | He used to take naps on the couch, but he sprawls out in that new lounge chair anymore.              |   
+|      yes     | Panythose are so expensive anymore that I just try to get a good suntan and forget about it.         |   
 |      iffy    | What’s the worst thing anymore about your job?                                                       |   
 |      iffy    | Well, anymore people just don’t save their money like they used to.                                  |   
 |      no      | [Does the heat really get to you?] Huh! Anymore it sure does.                                        |   
@@ -163,9 +163,9 @@ I lived in Buenos Aires for ~6 weeks during one of my summers in undergrad, but 
 - both _bolacear_ and _mentir_ map onto _lie_, but I think I use _bolacear_ in some of the cases when I'd say _to bullshit_ in English
 - I use _chile_ to refer to _hot sauce_ sometimes
 - I think I somewhat delibaretely avoid _colegio_, and instead use _secundaria_ for high school and _universidad_ for what I would call _college_ or _undergrad_ in English
-- I use _tirar_ over _jalar_
+- I typically use _tirar_ over _jalar_ when talking about _pulling_
 - _rentar_ goes both ways for me as it does in English
-- I only use _patata_ when referring to dishes like _patatas bravas_ and otherwise use _papa_, though I don't say _tortilla de patatas_
+- I only use _patata_ when referring to dishes like _patatas bravas_ and otherwise use _papa_. This isn't the case for all dishes, though—I don't say _tortilla de patatas_, for example.
 - I didn't learn the Spanish alphabet with &lt;ll&gt; or &lt;rr&gt;
 - I use _be_, _ve_, both _doble ve_ and _doble u_, and _ye_ to refer to &lt;b v w y&gt;
 
@@ -176,4 +176,4 @@ I lived in Buenos Aires for ~6 weeks during one of my summers in undergrad, but 
 - I think I tend to place adverbs after verbs more often?? I need to examine this more
 
 ### Spanish
-- I use both _últimamente_ and _ultimadamente_, and I get a sense that my use of _ulimadamente_ is sometimes perceived as erroneous
+- I use both _últimamente_ and _ultimadamente_, and I get a sense that my use of _ultimadamente_ is sometimes perceived as erroneous
