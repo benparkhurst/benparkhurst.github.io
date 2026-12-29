@@ -7,7 +7,7 @@ Heavily inspired by <a href="https://joeystanley.com/pages/idiolect/">Joey Stanl
 
 # Overview
 ## English
-I grew up in the San Francisco Bay Area (The Peninsula) and moved to Southern California just before high school. I am very much a speaker of (urban, coastal) California English, though I believe there is some influence from my family's idiolects, and to a lesser extent, from living in NYC. My mom and maternal grandmother, both of whom I grew up around, are from Southern Indiana, and my dad grew up primarily on the SF Peninsula. 
+I grew up in the San Francisco Bay Area (The Peninsula) and moved to Southern California just before high school. I am very much a speaker of (urban, coastal) California English, though I believe there is some influence from my family's idiolects, and also from living in NYC, though to a lesser extent. My mom and maternal grandmother, both of whom I grew up around, are from Southern Indiana, and my dad grew up primarily on the SF Peninsula. 
 
 ## Spanish
 I was exposed to Spanish pretty early (0-3 y/o), but it's not a home language for me, so I re-learned it in high school. I don't consider myself a heritage speaker, but my Spanish does have some heritage Spanish traits. I also skipped a year of Spanish, but I think that was due equally to interest in studying the language and my early exposure. 
@@ -17,17 +17,35 @@ Mexican and Northern Central American Spanishes are probably the primary influen
 I lived in Buenos Aires for ~6 weeks during one of my summers in undergrad, but 6-12 months after I got back to the US, most changes to my Spanish idiolect had become undone.
 
 # Vowels
+
+I'm going to try my best to re-record my vowels and provide new plots every few years, since vowel spaces change over individuals' lifespans and can be influenced by surrounding dialects and varieties. For a variety of reasons, I expect to observe more longitudinal differences in my English data than my Spanish, but all will be revealed in the data!
+
 ## English
-(Rainbow passage)
 
-(plot of monophthongs at midpoints)
+### Plots
 
-(animated plot of trajectories)
+#### December 2026
 
-(show old plot that I did in phonetics and phonology class?)
+Here's a plot of my stressed monophthongs from me reading the first portion of the <a href="https://phonetics.ucla.edu/voiceproject/English_Rainbow/English_Rainbow_Text.pdf">Rainbow Passage</a> a few times. I recorded them with a Shure SM58 and the APPL's EGG to look at my creaky voice patterns as well, which I'll analyze here soon enough. I also have some recordings of wordlists, since the part of the Rainbow Passage that I read isn't fully balanced for each vowel quality.
+
+<img src="eng_vowels_rainbow_2026.jpeg" alt="Vowel plot containing productions of my English monophthongs, circa 2026" width="720" height="500">
+
+I was pretty surprised to see my <sc>lot</sc> (AA) and <sc>thought</sc> (AO) not merged in this plot. It might be a result of there only being a few words with <sc>thought</sc> in this portion, though it is possible that these qualities just aren't as merged as I thought they were anymore... this should be confirmed by looking at my wordlist recordings.
+
+My pre-nasal <sc>trap</sc> is squarely in <sc>dress</sc> territory. This will be its own plot later, probably.
+
+I've also made a plot of my trajectories here. Note that the scale is different to the one above! This includes unstressed and reduced vowels, and I didn't do any filtering. Once I have looked at my wordlists, I'll do some outlier filtering—consider this current graph a bit of a placeholder. 
+
+<img src="eng_vowel_traj_rainbow_2026.jpeg" alt="Vowel plot containing smoothed trajectories of my English vowels, circa 2026" width="720" height="500">
+
+#### April 2023
+
+I made this plot for a homework assignment in an undergraduate Phonetics and Phonology course. The stimuli for these were isolated productions of the /hVd/ words that I recorded on my phone. Since I haven't been able to locate the original recording, I can't confirm these measurements.
+
+<img src="eng_vowels_apr_2023.png" alt="Vowel plot containing productions of my English monophthongs, circa 2023" width="720" height="500">
 
 ### LBMS/Californian shift
-- super merged but haven't quantified
+- check back on this after wordlist analysis
 
 ### some low vowel words
 - _aunt_ usually has an /ɑ/ when non-specific, but /æ/ when specific
@@ -42,8 +60,6 @@ I lived in Buenos Aires for ~6 weeks during one of my summers in undergrad, but 
 - Other pronunciations: _bourgeois_ (\[u\]),
 - Words I can't intuit: _sulfuric_
 
-
-
 ### Prelaterals
 - I'm pretty sure I say \[mɛlk\] but need to confirm
 - I tend to l-vocalize a bit—for example, when talking about _Kalmyk_ to people who aren't familiar with it, I have been asked whether the language's name has a lateral in it or not
@@ -52,9 +68,27 @@ I lived in Buenos Aires for ~6 weeks during one of my summers in undergrad, but 
 (I need to consult the literature on these)
 - /ɛə˞/ lowering: I've noticed this in my speech since moving to New York. It's not consistent, and doesn't affect monosyllabic words as far as I perceive and can measure
 
-
 ## Spanish
 - I don't think I have much vowel reduction in my idiolect
+
+### Plots
+
+#### December 2026
+
+Here are my Spanish vowels, which I plotted from a recording of me reading a translated version of the Grandfather Passage a few times. This was also recorded with a Shure SM58 and the APPL's EGG.
+
+<img src="span_vowels_abuelo_2026.jpeg" alt="Vowel plot containing productions of my English monophthongs, circa 2026" width="720" height="500">
+
+And my trajectories, not yet looking at diphthongs and only performing smoothing—this is also very much a placeholder.
+
+<img src="span_vowel_traj_abuelo_2026.jpeg" alt="Vowel plot containing smoothed trajectories of my Spanish vowels, circa 2026" width="720" height="500">
+
+#### February 2024
+
+And here's my first Spanish vowel plot! I made this when faffing about with some of my linguistics classmates in my undergrad late one night. I can't remember whether I recorded the stimuli on my phone or used a nicer mic, but I do remember that the points are based on single, isolated productions of /pVso/ for each vowel.
+
+<img src="spa_vowels_feb_2024.png" alt="Spanish vowel plot" width="720" height="500">
+
 
 # Consonants
 
@@ -62,8 +96,8 @@ I lived in Buenos Aires for ~6 weeks during one of my summers in undergrad, but 
 (English vs Spanish VoT)
 
 ## English
-- I'm a "train changer" and "drum major"
-- Wine-whine merger
+- I'm a "train changer" and "drum major"—coronal stops before /ɹ/ are affricated for me
+- I have the wine-whine merger. The only person I interact with regularly who I've noticed to not have this merger is my paternal grandmother, who's from Ann Arbor, MI.
 
 ## Spanish
 

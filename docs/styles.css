@@ -1,1 +1,6 @@
 /* css styles */
+
+/* Small caps*/
+sc {
+  font-variant: small-caps;
+}
